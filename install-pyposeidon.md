@@ -30,3 +30,7 @@ We want to reproduce the following environment to :
 `source .venv/bin/activate `
 
 `poetry install `
+
+
+![Screenshot from 2023-12-04 08-25-20](https://github.com/tomsail/pyPoseidon/assets/18373442/236db112-fe7c-4832-bdb0-3ed989b600a7)
+![Screenshot from 2023-12-02 22-17-48](https://github.com/tomsail/pyPoseidon/assets/18373442/c1da9a69-9ab3-4b1a-b243-fbcb67fc75e9)
