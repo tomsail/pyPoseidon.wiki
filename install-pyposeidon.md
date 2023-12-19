@@ -25,6 +25,8 @@ We want to reproduce the following environment to :
 
 4. create an environment for the custom package and install the remaining librairies
 
-python -mvenv .venv
-source .venv/bin/activate 
-poetry install 
+`python -mvenv .venv`
+
+`source .venv/bin/activate `
+
+`poetry install `
