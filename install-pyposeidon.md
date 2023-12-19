@@ -13,12 +13,12 @@ We want to reproduce the following environment to :
 
 1. clone this fork of pyposeidon 
      
-     git clone https://github.com/tomsail/pyPoseidon.git
+`git clone https://github.com/tomsail/pyPoseidon.git`
 
 2. delete the poetry.lock 
 
-     rm poetry.lock 
+`rm poetry.lock `
 
 3. create a new environment containing only the binaries 
 
-     mamba env create -n name_env -f environments/binary-p3.11.yml
+`mamba env create -n name_env -f environments/binary-p3.11.yml`
