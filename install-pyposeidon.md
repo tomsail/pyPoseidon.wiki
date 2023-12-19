@@ -22,3 +22,9 @@ We want to reproduce the following environment to :
 3. create a new environment containing only the binaries 
 
 `mamba env create -n name_env -f environments/binary-p3.11.yml`
+
+4. create an environment for the custom package and install the remaining librairies
+
+python -mvenv .venv
+source .venv/bin/activate 
+poetry install 
