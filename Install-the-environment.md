@@ -11,30 +11,36 @@ After having installed the pyposeidon libraries, you'll be able to
 
 ***
 
-## install the binaries : quick setup
+# install the binaries : quick setup
 
 1. clone this fork of pyposeidon 
      
-`git clone https://github.com/tomsail/pyPoseidon.git`
+```bash
+git clone https://github.com/tomsail/pyPoseidon.git
+```
 
 2. delete the poetry.lock 
 
-`rm poetry.lock `
+```bash
+rm poetry.lock
+```
 
 3. create a new environment containing only the binaries 
 
-`mamba env create -n name_env -f environments/binary-p3.11.yml`
+```bash
+mamba env create -n name_env -f environments/binary-p3.11.yml
+```
 
 4. create an environment for the custom package and install the remaining librairies
 
-`python -mvenv .venv`
-
-`source .venv/bin/activate `
-
-`poetry install `
+```bash
+python -mvenv .venv
+source .venv/bin/activate
+poetry install
+```
 
 *** 
-## the whole procedure -- long story 
+# the whole procedure -- long story 
 
 ## Rationale
 
