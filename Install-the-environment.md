@@ -44,7 +44,7 @@ poetry install
 
 ## Rationale
 
-The idea in a larger scope (i.e. other dev environment) is to end up with 3 nested environments:
+The idea in a larger scope (i.e. like for any other dev environment) is to end up with 3 nested environments:
 
 1. The outer environment is called `base` and is managed by conda. This one contains basic utilities that you would expect to find in your OS. The reason we need this is because we don't have these utilities on windows.
 2. The middle environment is called `"${PROJ_NAME}"` and is also managed by conda. This one should be "**stacked**" on top of the `base` environment and contains the binary dependencies of the specific project (including python!)
