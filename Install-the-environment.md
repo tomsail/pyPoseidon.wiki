@@ -77,11 +77,18 @@ _not needed for Linux, although you should install pipx and the associated libra
 
 ### Steps
 
+0. Create `~/.bashrc.bdap` and make sure that it sourced at the end of `.bashrc`
+
+```bash
+touch ~/.bashrc.base
+echo 'source ~/.bashrc.base' >> ~/.bashrc
+```
+
 1.  Create `~/.local/bin` and add it to PATH
 
 ```bash
 mkdir -p ~/.local/bin
-cat << 'EOF' >> ~/.bashrc
+cat << 'EOF' >> ~/.bashrc.base
 # Start PATH
 PATH=~/.local/bin:"${PATH}"
 export PATH
@@ -114,7 +121,7 @@ EOF
 4. Setup conda
 
 ``` bash
-cat << 'EOF' >> ~/.bashrc
+cat << 'EOF' >> ~/.bashrc.base
 # Start micromamba
 MAMBA_EXE=$(which micromamba)
 if [[ -d /scratch ]]; then
@@ -166,7 +173,7 @@ conda create \
 7. Auto activate the base environment
 
 ```bash
-echo 'conda activate base' >> .bashrc
+echo 'conda activate base' >> .bashrc.base
 ```
 
 8. Start a new shell.
@@ -182,7 +189,7 @@ We override the default `PIPX_HOME` in order to force pipx to create the virtual
 ``` bash
 pip install --user pipx
 mkdir -p /scratch/$(whoami)/.pipx/
-echo "export PIPX_HOME=/scratch/$(whoami)/.pipx/" >> ~/.bashrc
+echo "export PIPX_HOME=/scratch/$(whoami)/.pipx/" >> ~/.bashrc.base
 ```
 
 10. Install pure-python utilities
