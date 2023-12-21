@@ -77,7 +77,7 @@ _not needed for Linux, although you should install pipx and the associated libra
 
 ### Steps
 
-0. Create `~/.bashrc.bdap` and make sure that it sourced at the end of `.bashrc`
+0. Create `~/.bashrc.base` and make sure that it sourced at the end of `.bashrc`
 
 ```bash
 touch ~/.bashrc.base
