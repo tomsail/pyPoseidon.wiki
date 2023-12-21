@@ -46,7 +46,9 @@ poetry install
 
 The idea in a larger scope (i.e. like for any other dev environment) is to end up with 3 nested environments:
 
-1. The outer environment is called `base` and is managed by conda. This one contains basic utilities that you would expect to find in your OS. The reason we need this is because we don't have these utilities on windows.
+1. The outer environment is called `base` and is managed by conda. This one contains basic utilities that you would expect to find in your OS. There can be different reasons why we need this `base` environment:  
+   * we don't have these utilities on windows
+   * we don't have `sudo` permissions on our Linux Machine/VM
 2. The middle environment is called `"${PROJ_NAME}"` and is also managed by conda. This one should be "**stacked**" on top of the `base` environment and contains the binary dependencies of the specific project (including python!)
 3. The inner environment is a python virtual environment (`.venv`) created with the python of the middle environment. All the python dependencies go here.
 
