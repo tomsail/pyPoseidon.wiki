@@ -102,7 +102,7 @@ EOF
 2. Install micromamba
 
 ``` bash
-wget --output-document ~/.local/bin/micromamba https://github.com/mamba-org/micromamba-releases/releases/download/2.5.0-1/micromamba-linux-64
+wget --output-document ~/.local/bin/micromamba https://github.com/mamba-org/micromamba-releases/releases/download/2.6.2-1/micromamba-linux-64
 chmod +x ~/.local/bin/micromamba
 ```
 
